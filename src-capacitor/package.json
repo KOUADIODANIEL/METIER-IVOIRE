@@ -1,0 +1,13 @@
+{
+  "name": "metiers",
+  "version": "0.0.1",
+  "description": "Projet de recherche professionnel de metier plus proche de toi",
+  "author": "daniel.adjoumani@snedai.com <daniel.adjoumani@snedai.com>",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  }
+}

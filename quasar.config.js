@@ -12,6 +12,8 @@ export default defineConfig((/* ctx */) => {
     // --> boot files are part of "main.js"
     // https://v2.quasar.dev/quasar-cli-vite/boot-files
     boot: [
+      'axios',
+      'pinia',
     ],
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#css
@@ -58,7 +60,7 @@ export default defineConfig((/* ctx */) => {
 
       // extendViteConf (viteConf) {},
       // viteVuePluginOptions: {},
-      
+
       vitePlugins: [
         ['vite-plugin-checker', {
           eslint: {
@@ -90,7 +92,8 @@ export default defineConfig((/* ctx */) => {
       // directives: [],
 
       // Quasar plugins
-      plugins: []
+      plugins: ["Notify", "Loading"],
+
     },
 
     // animations: 'all', // --- includes all animations
@@ -156,6 +159,14 @@ export default defineConfig((/* ctx */) => {
     capacitor: {
       hideSplashscreen: true
     },
+    // capacitor: {
+    //   ios: false,
+    //   android: true,
+    //   splashscreen: {
+    //     backgroundColor: '#ffffff'
+    //   }
+    // }
+
 
     // Full list of options: https://v2.quasar.dev/quasar-cli-vite/developing-electron-apps/configuring-electron
     electron: {
